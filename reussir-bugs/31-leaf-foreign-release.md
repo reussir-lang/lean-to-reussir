@@ -14,11 +14,12 @@ upstream `36a55a0f` (Reussir branch `l2r-base13-r7`, tree `6dc99546`; 168 added 
 `scripts/l2r.py` does not check for the patch: without it the programs
 are the same and one kind of release is slower.
 
-**Upstream (2026-11-18):** Open at `36a55a0f`: new with upstream's drop
-series of 2026-11-01 (#924 added the count test of the bridge). On
-`l2r-base12` the same release was a direct free. Not reported: the
-maintainer takes changes from this directory. The patch applies to a
-clean `36a55a0f` alone.
+**Upstream (2026-11-23):** Fixed by reussir#1102 (`9e9ad3ec`), which is
+31-a's change. At lean2rr's base `36a55a0f` the cost is still there
+(new with upstream's drop series of 2026-11-01; #924 added the count
+test of the bridge; on `l2r-base12` the same release was a direct
+free), so 31-a stays in the series until the base moves past
+`9e9ad3ec`. The patch applies to a clean `36a55a0f` alone.
 
 ## Context
 
