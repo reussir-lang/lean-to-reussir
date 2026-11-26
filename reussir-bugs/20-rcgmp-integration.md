@@ -238,9 +238,14 @@ and `rcgmp::divsi_exact` a parameter.
 Nat` and `i64 as Nat` are refused, `Nat` has no negation, and `-` on
 `Nat` stops at zero (checked by the review with one program of each).
 A negative value can reach such a division only from the foreign side
-(a texture that returns a negative `Mpz` at type `Nat`); the result is
-then a wrong number, not undefined behaviour of the generated code
-(read in mlir-rcgmp's lowering: no `nuw`, `exact` or assume flag).
+(a texture that returns a negative `Mpz` at type `Nat`). The result is
+then a wrong number: immediates are divided unsigned, with no assume
+flag (`shl nuw` is derived by LLVM and holds for every input). For
+`divsi_exact` the result is unspecified (`udiv exact`), as it is
+without the patch for a dividend that is not a multiple (`sdiv
+exact`). (Corrected on 2026-11-26: this paragraph said that the
+lowering has no `exact` flag; a review of the patch's standalone form
+found the flag by running the patched rrc.)
 
 **Measured** (AArch64 instructions at `-O aggressive`, immediate path /
 whole function, the compiler at 20-a against the compiler at 20-g):
