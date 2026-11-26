@@ -16,12 +16,13 @@ upstream `36a55a0f` (Reussir branch `l2r-base13-r7`, tree `6dc99546`; 246 added 
 the rest tests). `scripts/l2r.py` does not check for the patch: without
 it the programs are the same and frees of such records are slower.
 
-**Upstream (2026-11-18):** Open at `36a55a0f`: new with upstream's drop
+**Upstream (2026-11-26):** Fixed by reussir#1113 (`fdf373be`), which is
+32-a's change. 32-a stays in the series until lean2rr's base moves
+past that commit. At `36a55a0f` the cost is there: new with upstream's drop
 series of 2026-11-01. The local patches of `l2r-base12` (23-h, 23-i
 and 23-j of the deleted entry 23,
 [history](README.md#history-entries-19-23-and-24-deleted-2026-11-18))
-had these fast paths for such records. Not reported: the maintainer takes changes from
-this directory. The patch applies to a clean `36a55a0f` alone, and in
+had these fast paths for such records. The patch applies to a clean `36a55a0f` alone, and in
 either order with 31-a.
 
 ## Context
