@@ -1959,6 +1959,9 @@ by the policy. reussir#1102 (31-a) was merged on 2026-11-23 as
 `9e9ad3ec`, with the same rule for 31-a and entry 31. reussir#1113
 (32-a) was merged on 2026-11-26 as `fdf373be`, with the same rule
 for 32-a and entry 32.
+reussir#1115 (34-a) was merged on 2026-11-30 as `c9449733`, with the
+same rule for 34-a and entry 34. reussir#1170 (20-g in a form that
+needs no other patch of the series) is open.
 
 ## History: the move to 95d9a1c8 (2026-10-26)
 

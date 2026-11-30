@@ -16,10 +16,11 @@ upstream `36a55a0f` (Reussir branch `l2r-base13-r7`, tree `6dc99546`; 2 files, +
 are the same and one kind of release is slower. The gate on the series
 with it passed (gate 57, 2026-11-18).
 
-**Upstream (2026-11-18):** Open at `36a55a0f`: new with upstream's drop
+**Upstream (2026-11-30):** Fixed by reussir#1115 (`c9449733`), which is
+34-a's change. 34-a stays in the series until lean2rr's base moves
+past that commit. At `36a55a0f` the cost is there: new with upstream's drop
 series of 2026-11-01, as entry 31. On `l2r-base12` the same release was
-direct code. Not reported: the maintainer takes changes from this
-directory. The patch needs 31-a (the rule that it widens) and 32-a (the
+direct code. The patch needs 31-a (the rule that it widens) and 32-a (the
 class that it uses); it does not apply to a clean `36a55a0f` alone.
 
 ## Context
